@@ -17,3 +17,18 @@ export interface PropertyProps {
   image: string;
   discount: string;
 }
+export interface Property {
+  id: number;
+  title: string;
+  description: string;
+  price: number;
+  location: string;
+  images: string[];
+  rating: number;
+}
+
+export interface Review {
+  user: string;
+  rating: number;
+  comment: string;
+}
